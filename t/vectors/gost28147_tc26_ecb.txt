@@ -1,0 +1,12 @@
+# GOST 28147-89 KAT vectors (ECB) — TC26 S-box
+# Format per line:
+# <KEY_HEX> <PT_HEX> <CT_HEX> <SBOX_NAME>
+# Source: GOST R 34.13-2015, Annex A.2 (Magma examples)
+
+# Key K
+ffeeddccbbaa99887766554433221100f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff 92def06b3c130a59 2b073f0494f372a0 tc26
+ffeeddccbbaa99887766554433221100f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff db54c704f8189d20 de70e715d3556e48 tc26
+ffeeddccbbaa99887766554433221100f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff 4a98fb2e67a8024c 11d8d9e9eacfbc1e tc26
+ffeeddccbbaa99887766554433221100f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff 8912409b17b57e41 7c68260996c67efb tc26
+
+

@@ -1,0 +1,13 @@
+# GOST 28147-89 KAT vectors (ECB) — CryptoPro S-box
+# Format per line:
+# <KEY_HEX> <PT_HEX> <CT_HEX> <SBOX_NAME>
+# Example:
+# ffeeddccbbaa99887766554433221100ffeeddccbbaa99887766554433221100 1122334455667788 <EXPECTED_CT_HEX> cryptopro
+#
+# Source references to populate (uncomment/add lines above this block):
+# - RFC 5830 (IETF) — GOST 28147-89
+# - CryptoPro guidance / TK-26 publications
+#
+# NOTE: Lines starting with '#' are ignored by the test harness.
+
+
